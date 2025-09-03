@@ -1,1 +1,3 @@
 # M2A3---HTML-Semantico
+
+Convertí los div a etiquetas semánticas (header, nav, main, article, aside, footer), con un solo main y jerarquía h1, h2 (y h3 en el aside) para mejorar accesibilidad y estructura. Puse la fecha en time datetime para que sea más accesible. La cita va en blockquote con footer, porque blockquote/q son para palabras citadas y cite para títulos de obras. El contacto quedó en address y el link usa texto descriptivo (“el sitio de Example”)que mejora usabilidad y claridad. Mantuve el CSS original y sólo quité los puntos para que no se aplicaran a las clases sino a las etiquetas directas.
